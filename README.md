@@ -25,3 +25,8 @@ Each bot files its section by 6:40 AM. The Chief of Staff merges them into one p
 Deeper Grok API use for custom dashboards, automated weekly business reviews, and voice-first control of the whole team.
 ## Screenshot
 <img width="700" height="849" alt="image" src="https://github.com/user-attachments/assets/84185cdc-845e-4a9d-add7-970b90e896b1" />
+
+With Ultra and the Grok API, I'm building:
+- **Automated weekly business review**: an agent that pulls sales, traffic and inventory data every Monday and writes a one-page readout with the three things that changed and why
+- **Custom dashboards**: live Grok-powered views that answer plain-English questions on top of connected data
+- **Voice-first control**: running the whole bot team hands-free from my phone during the commute and on the sidelines of kids' games
