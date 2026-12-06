@@ -23,3 +23,5 @@ Each bot files its section by 6:40 AM. The Chief of Staff merges them into one p
 
 ## What I want to build next
 Deeper Grok API use for custom dashboards, automated weekly business reviews, and voice-first control of the whole team.
+## Screenshot
+<img width="700" height="849" alt="image" src="https://github.com/user-attachments/assets/84185cdc-845e-4a9d-add7-970b90e896b1" />
